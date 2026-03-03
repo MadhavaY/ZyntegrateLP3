@@ -1,0 +1,42 @@
+.trigger-wrapper {
+  width: 100%;
+  overflow: hidden;
+  /* background: #f9fafb; */
+  padding: 30px 0;
+  margin: auto;
+  align-items: center;
+  border-radius: 10rem;
+}
+
+.trigger-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 40s linear infinite;
+}
+
+.trigger-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 40px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.icon {
+  background: rgb(1, 1, 1);
+  padding: 12px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}

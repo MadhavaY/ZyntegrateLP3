@@ -1,0 +1,106 @@
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;  /* stack children vertically */
+  align-items: center;     /* horizontal centering */
+  justify-content: center; /* vertical centering */
+  text-align: center;
+  overflow: hidden;
+  color: #000;
+  padding: 0 20px;
+  font-family: 'Inter', sans-serif;
+  background: transparent;
+}
+
+.hero-shape {
+  position: absolute;
+}
+
+
+/* Center content wrapper */
+.hero-center {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Eyebrow */
+.eyebrow {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #000;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid rgba(0,0,0,0.15);
+}
+
+/* Headline */
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.1;
+  margin: 30px 0;
+  letter-spacing: -0.03em;
+  color: #000;
+}
+
+.headline-emphasis {
+  color: #111;
+  font-weight: 600;
+}
+
+/* Subtitle */
+.hero-subtitle {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  max-width: 700px;
+  margin: 20px auto 0 auto;
+  text-align: center;
+  color: #000;
+  display: block;
+}
+
+/* Buttons */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.btn {
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid #000;
+  background: transparent;
+  color: #000;
+}
+
+.btn:hover {
+  background: rgba(0,0,0,0.05);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .hero-subtitle {
+    font-size: 1rem;
+    max-width: 90%;
+  }
+  .hero-actions {
+    flex-direction: column;
+  }
+}

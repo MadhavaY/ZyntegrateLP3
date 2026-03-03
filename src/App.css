@@ -1,0 +1,44 @@
+
+.center-text {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ai-demo {
+  margin: 50px auto;
+  padding: 32px;
+  border-radius: 16px;
+  max-width: 600px;
+  background: rgba(240, 240, 250, 0.7);
+  backdrop-filter: blur(8px);
+}
+
+.ai-command {
+  font-style: italic;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.ai-response {
+  font-weight: 500;
+  color: #444;
+}
+
+/*
+  CTA
+ */
+.final-cta {
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.final-cta h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 24px;
+}
+
+.final-cta p {
+  font-size: 1.1rem;
+  margin-bottom: 32px;
+}
